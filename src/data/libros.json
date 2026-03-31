@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "nombre": "Cien años de soledad",
+    "autor": "Gabriel García Márquez",
+    "año_de_lanzamiento": 1967,
+    "editorial": "Editorial Sudamericana",
+    "precio": 24990,
+    "stock": 15,
+    "categoria": "Realismo Mágico",
+    "sinopsis": "La saga de la familia Buendía en el pueblo ficticio de Macondo, una metáfora de la historia de América Latina.",
+    "imagen_portada": "/covers/cien-anios.webp"
+  },
+  {
+    "id": 2,
+    "nombre": "1984",
+    "autor": "George Orwell",
+    "año_de_lanzamiento": 1949,
+    "editorial": "Secker & Warburg",
+    "precio": 15500,
+    "stock": 20,
+    "categoria": "Distopía",
+    "sinopsis": "En una sociedad vigilada por el Gran Hermano, Winston Smith intenta rebelarse contra un sistema totalitario.",
+    "imagen_portada": "/covers/1984.webp"
+  },
+  {
+    "id": 3,
+    "nombre": "El principito",
+    "autor": "Antoine de Saint-Exupéry",
+    "año_de_lanzamiento": 1943,
+    "editorial": "Reynal & Hitchcock",
+    "precio": 9990,
+    "stock": 50,
+    "categoria": "Infantil / Filosófico",
+    "sinopsis": "Un aviador perdido en el desierto se encuentra con un pequeño príncipe que viaja de planeta en planeta.",
+    "imagen_portada": "/covers/principito.webp"
+  },
+  {
+    "id": 4,
+    "nombre": "Don Quijote de la Mancha",
+    "autor": "Miguel de Cervantes",
+    "año_de_lanzamiento": 1605,
+    "editorial": "Juan de la Cuesta",
+    "precio": 32000,
+    "stock": 8,
+    "categoria": "Clásico",
+    "sinopsis": "Las aventuras de un hidalgo que, tras leer demasiados libros de caballería, decide hacerse caballero andante.",
+    "imagen_portada": "/covers/quijote.webp"
+  },
+  {
+    "id": 5,
+    "nombre": "Crónica de una muerte anunciada",
+    "autor": "Gabriel García Márquez",
+    "año_de_lanzamiento": 1981,
+    "editorial": "La Oveja Negra",
+    "precio": 12990,
+    "stock": 12,
+    "categoria": "Novela",
+    "sinopsis": "Un relato sobre el asesinato de Santiago Nasar y cómo todo el pueblo sabía que iba a ocurrir.",
+    "imagen_portada": "/covers/cronica-muerte.webp"
+  },
+  {
+    "id": 6,
+    "nombre": "Fahrenheit 451",
+    "autor": "Ray Bradbury",
+    "año_de_lanzamiento": 1953,
+    "editorial": "Ballantine Books",
+    "precio": 18500,
+    "stock": 25,
+    "categoria": "Ciencia Ficción",
+    "sinopsis": "Guy Montag es un bombero cuya misión no es apagar incendios, sino quemar libros en una sociedad que los prohíbe.",
+    "imagen_portada": "/covers/fahrenheit.webp"
+  },
+  {
+    "id": 7,
+    "nombre": "Orgullo y prejuicio",
+    "autor": "Jane Austen",
+    "año_de_lanzamiento": 1813,
+    "editorial": "T. Egerton",
+    "precio": 21000,
+    "stock": 18,
+    "categoria": "Romance",
+    "sinopsis": "La turbulenta relación entre Elizabeth Bennet y el adinerado Fitzwilliam Darcy en la Inglaterra rural.",
+    "imagen_portada": "/covers/orgullo-prejuicio.webp"
+  },
+  {
+    "id": 8,
+    "nombre": "El Hobbit",
+    "autor": "J.R.R. Tolkien",
+    "año_de_lanzamiento": 1937,
+    "editorial": "George Allen & Unwin",
+    "precio": 27990,
+    "stock": 30,
+    "categoria": "Fantasía",
+    "sinopsis": "Bilbo Bolsón se embarca en una aventura épica con enanos y un mago para recuperar un tesoro custodiado por un dragón.",
+    "imagen_portada": "/covers/hobbit.webp"
+  },
+  {
+    "id": 9,
+    "nombre": "La sombra del viento",
+    "autor": "Carlos Ruiz Zafón",
+    "año_de_lanzamiento": 2001,
+    "editorial": "Planeta",
+    "precio": 23500,
+    "stock": 10,
+    "categoria": "Misterio",
+    "sinopsis": "En la Barcelona de posguerra, un joven descubre un libro maldito que cambiará su vida para siempre.",
+    "imagen_portada": "/covers/sombra-del-viento.webp"
+  },
+  {
+    "id": 10,
+    "nombre": "Rayuela",
+    "autor": "Julio Cortázar",
+    "año_de_lanzamiento": 1963,
+    "editorial": "Editorial Sudamericana",
+    "precio": 19990,
+    "stock": 7,
+    "categoria": "Contracultura",
+    "sinopsis": "Una novela introspectiva que puede leerse en diferentes órdenes, narrando la vida de Horacio Oliveira.",
+    "imagen_portada": "/covers/rayuela.avif"
+  }
+]
